@@ -28,9 +28,11 @@ python3 main.py /output/entry.png
   byte-identical PNGs (verified: SHA-256
   `001ee354cc4fd9a0b2906030fc93677f30fdf5837340be63e4f2704073d002d7`).
 - Output: 1024×1024 PNG, 130,142 bytes (limit: 1 MiB, 1024×1024).
-- Requires Python 3.13 and Pillow plus DejaVu fonts. Local testing
-  was done on Python 3.12.3 / Pillow 10.2.0; re-verify on Python 3.13
-  before submitting.
+- Requires Python 3.13 and Pillow plus DejaVu fonts to draw from
+  scratch. Local testing was done on Python 3.12.3 / Pillow 10.2.0;
+  re-verify on Python 3.13 before submitting. If Pillow or the fonts
+  are missing, main.py copies the pre-drawn entry.png (byte-identical)
+  instead, using only the standard library.
 
 ## Licence
 

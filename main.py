@@ -17,6 +17,8 @@ Requires: Python 3.13, Pillow, DejaVu fonts (standard on the
 make.fun sandbox image). Run:  python3 main.py [/output/entry.png]
 """
 
+from __future__ import annotations
+
 import shutil
 import sys
 from pathlib import Path
